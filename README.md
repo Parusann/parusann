@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Computer+Engineering+%40+Toronto+Metropolitan;From+RTL+to+REST+%E2%80%94+CPUs%2C+Apps+%26+On-Device+AI;Open+to+a+12-month+co-op+from+Jan+2027)](https://parusann.github.io)
+[![Computer Engineering at Toronto Metropolitan University. Available May 2027 for an 8-, 12-, or 16-month co-op.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=Computer+Engineering+%40+Toronto+Metropolitan;From+RTL+to+REST+%E2%80%94+CPUs%2C+Apps+%26+On-Device+AI;May+2027+co-op+%C2%B7+8%2C+12%2C+or+16+months)](https://parusann.github.io)
 
 <p>
   <a href="https://parusann.github.io">
@@ -25,7 +25,7 @@
 
 **AI Systems Developer | Multi-Model Orchestration** at **Global Cleantech Directory (GCD)** · October 2026–present
 
-I built routing logic for a prototype that selects an AI model for each cleantech task. I compared response quality, latency, token usage, and estimated cost per request. I also redesigned the GCD Intelligence Engine’s chat and onboarding flows and connected account actions to backend APIs, including sign-out across browser tabs.
+I built routing logic for a prototype that selects an AI model for each cleantech task. I compared response quality, latency, token usage, and estimated cost per request.
 
 ```text
 🎓  Computer Engineering @ Toronto Metropolitan University
@@ -33,10 +33,10 @@ I built routing logic for a prototype that selects an AI model for each cleantec
 🎮  Previously Game Developer @ Riot Games (May–Aug 2024, remote)
 ⚙️  From RTL to REST — I've shipped a formally-verified RISC-V CPU, a live
     AI-agent platform with 690+ tests, and an offline-AI desktop app
-🔍  Seeking a 12-month co-op starting January 2027
+🔍  Available May 2027 for an 8-, 12-, or 16-month co-op
 ```
 
-[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf)
+[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf?v=20261127)
 
 ---
 
@@ -47,6 +47,9 @@ I built routing logic for a prototype that selects an AI model for each cleantec
     <td width="50%" valign="top">
       <h3 align="center">🧬 Xenolinguist</h3>
       <p align="center">
+        <a href="https://parusann.github.io/Xenolinguist/#research">
+          <img alt="Try the research demo" src="https://img.shields.io/badge/RESEARCH_DEMO-34d399?style=for-the-badge"/>
+        </a>
         <a href="https://github.com/Parusann/Xenolinguist">
           <img src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
@@ -69,11 +72,11 @@ I built routing logic for a prototype that selects an AI model for each cleantec
     <td width="50%" valign="top">
       <h3 align="center">🍿 Bingery</h3>
       <p align="center">
-        <a href="https://github.com/Parusann/bingery">
-          <img src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
         <a href="https://bingery.fly.dev">
-          <img src="https://img.shields.io/badge/LIVE_APP-34d399?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+          <img alt="Try Bingery" src="https://img.shields.io/badge/LIVE_APP-34d399?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+        </a>
+        <a href="https://github.com/Parusann/bingery">
+          <img alt="Bingery source code" src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
       <p align="center">
@@ -110,11 +113,11 @@ I built routing logic for a prototype that selects an AI model for each cleantec
     <td width="50%" valign="top">
       <h3 align="center">🛰️ LaunchLedger</h3>
       <p align="center">
-        <a href="https://github.com/Parusann/LaunchLedger">
-          <img src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
         <a href="https://parusann.github.io/LaunchLedger/">
-          <img src="https://img.shields.io/badge/DASHBOARD-34d399?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+          <img alt="Open the LaunchLedger dashboard" src="https://img.shields.io/badge/DASHBOARD-34d399?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+        </a>
+        <a href="https://github.com/Parusann/LaunchLedger">
+          <img alt="LaunchLedger source code" src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
       <p align="center">
@@ -137,7 +140,8 @@ I built routing logic for a prototype that selects an AI model for each cleantec
 
 | Project | What it is |
 |---|---|
-| **[EdgeSpark](https://github.com/Parusann/edgespark)** | Quantized speculative decoding on a single consumer AMD GPU (RX 7900 XTX / ROCm), with a confidence-head calibration study. |
+| **[GCD Intelligence Engine](https://parusann.github.io/#project-gcd)** | At Global Cleantech Directory, I redesigned agent chat and onboarding for individuals and companies, connected account flows to backend APIs, and synchronized sign-out across browser tabs. Verified sign-out in 24 browser flows across 12 pages and both account types. |
+| **[EdgeSpark](https://github.com/Parusann/edgespark)** | Verified that speculative decoding produced the same greedy output tokens as the Qwen3-4B baseline on an AMD RX 7900 XTX. The projected INT8 throughput gains come from a simulation. |
 | **[Parley](https://github.com/Parusann/parley)** | Push-to-talk voice dictation for Windows, built on whisper-local — hold a key, speak, and text lands at your cursor. 100% offline, ~135 ms round-trip on a Vulkan GPU, 186 tests. |
 | **[ZenithSpectra](https://github.com/Parusann/ZenithSpectra)** | AI science-intelligence platform tracking space exploration & frontier physics — credibility-ranked sources, trending topics, and source-backed Q&A with a Gemma 4 model I fine-tuned (QLoRA) on an RX 7900 XTX. |
 | **[Distributed URL Shortener](https://github.com/Parusann/distributed-url-shortener)** | Go + Redis + PostgreSQL service behind nginx, load-tested at ~3,500 req/s with 0% errors (k6), with write-behind click analytics and Grafana dashboards. |
