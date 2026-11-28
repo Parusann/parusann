@@ -23,6 +23,10 @@
 
 ### About me
 
+**AI Systems Developer | Multi-Model Orchestration** at **Global Cleantech Directory (GCD)** · October 2026–present
+
+I built routing logic for a prototype that selects an AI model for each cleantech task. I compared response quality, latency, token usage, and estimated cost per request. I also redesigned the GCD Intelligence Engine’s chat and onboarding flows and connected account actions to backend APIs, including sign-out across browser tabs.
+
 ```text
 🎓  Computer Engineering @ Toronto Metropolitan University
 💼  ML Engineer @ Outlier AI
