@@ -23,20 +23,20 @@
 
 ### About me
 
-**AI Systems Developer | Multi-Model Orchestration** at **Global Cleantech Directory (GCD)** · October 2026–present
+**AI Systems Developer | Multi-Model Orchestration** at **[Global Cleantech Directory (GCD)](https://globalcleantechdirectory.ca/)** · October 2026–present
 
 I built routing logic for a prototype that selects an AI model for each cleantech task. I compared response quality, latency, token usage, and estimated cost per request.
 
 ```text
 🎓  Computer Engineering @ Toronto Metropolitan University
-💼  ML Engineer @ Outlier AI
+💼  Previously Machine Learning Engineer @ Outlier AI (contract)
 🎮  Previously Game Developer @ Riot Games (May–Aug 2024, remote)
 ⚙️  From RTL to REST — I've shipped a formally-verified RISC-V CPU, a live
     AI-agent platform with 690+ tests, and an offline-AI desktop app
 🔍  Available May 2027 for an 8-, 12-, or 16-month co-op
 ```
 
-[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf?v=20261127)
+[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf?v=20261128)
 
 ---
 
@@ -140,7 +140,7 @@ I built routing logic for a prototype that selects an AI model for each cleantec
 
 | Project | What it is |
 |---|---|
-| **[GCD Intelligence Engine](https://parusann.github.io/#project-gcd)** | At Global Cleantech Directory, I redesigned agent chat and onboarding for individuals and companies, connected account flows to backend APIs, and synchronized sign-out across browser tabs. Verified sign-out in 24 browser flows across 12 pages and both account types. |
+| **[GCD Intelligence Engine](https://globalcleantechdirectory.ca/)** | At Global Cleantech Directory, I redesigned agent chat and onboarding for individuals and companies, connected account flows to backend APIs, and synchronized sign-out across browser tabs. Verified sign-out in 24 browser flows across 12 pages and both account types. [Project details](https://parusann.github.io/#project-gcd) |
 | **[EdgeSpark](https://github.com/Parusann/edgespark)** | Verified that speculative decoding produced the same greedy output tokens as the Qwen3-4B baseline on an AMD RX 7900 XTX. The projected INT8 throughput gains come from a simulation. |
 | **[Parley](https://github.com/Parusann/parley)** | Push-to-talk voice dictation for Windows, built on whisper-local — hold a key, speak, and text lands at your cursor. 100% offline, ~135 ms round-trip on a Vulkan GPU, 186 tests. |
 | **[ZenithSpectra](https://github.com/Parusann/ZenithSpectra)** | AI science-intelligence platform tracking space exploration & frontier physics — credibility-ranked sources, trending topics, and source-backed Q&A with a Gemma 4 model I fine-tuned (QLoRA) on an RX 7900 XTX. |
