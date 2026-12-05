@@ -36,7 +36,7 @@ I built routing logic for a prototype that selects an AI model for each cleantec
 🔍  Available May 2027 for an 8-, 12-, or 16-month co-op
 ```
 
-[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf?v=20261128)
+[Download my résumé](https://parusann.github.io/assets/Parusan_Natheeswaran_Resume.pdf?v=20261205)
 
 ---
 
@@ -95,16 +95,23 @@ I built routing logic for a prototype that selects an AI model for each cleantec
     <td width="50%" valign="top">
       <h3 align="center">⚡ Pulsar-V</h3>
       <p align="center">
+        <a href="https://parusann.github.io/pulsar-v/">
+          <img alt="Open the Pulsar-V CPU Lab" src="https://img.shields.io/badge/OPEN_CPU_LAB-13756F?style=for-the-badge"/>
+        </a>
         <a href="https://github.com/Parusann/pulsar-v">
-          <img src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+          <img alt="View Pulsar-V source and results" src="https://img.shields.io/badge/VIEW_CODE-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
-      <p align="center">
-        <b>RV32I CPU built from scratch in SystemVerilog</b> — a single-cycle core and a 5-stage pipelined core with hazard forwarding and branch prediction. <b>38/38 riscv-arch-test compliance (+ Zifencei 1/1)</b> vs the official SAIL model, <b>43/43 riscv-formal bounded checks</b> on both cores, <b>38.8 MHz post-route</b> on an ECP5-85F, and measured CPI of 1.00–1.27 with BTB hit rates up to 99.6%.
+      <p>
+        <b>Situation.</b> Two verified RV32I cores, with pipeline behavior documented in waveforms.<br/>
+        <b>Task.</b> Make the five-stage core inspectable clock by clock in a browser.<br/>
+        <b>Action.</b> Compiled the SystemVerilog to WebAssembly and built an editable assembly lab with a 3D pipeline.<br/>
+        <b>Result.</b> Seven lab checks pass. Both cores passed 43/43 bounded formal checks and 41/41 executed RISC-V tests.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/SystemVerilog-1a1a2e?style=flat-square"/>
         <img src="https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=yellow"/>
+        <img src="https://img.shields.io/badge/WebAssembly-1a1a2e?style=flat-square"/>
         <img src="https://img.shields.io/badge/cocotb-1a1a2e?style=flat-square"/>
         <img src="https://img.shields.io/badge/riscv--formal-1a1a2e?style=flat-square"/>
         <img src="https://img.shields.io/badge/Yosys%2Bnextpnr-1a1a2e?style=flat-square"/>
@@ -205,7 +212,7 @@ I built routing logic for a prototype that selects an AI model for each cleantec
 
 ```javascript
 const parusan = {
-    recentlyShipped: ["Xenolinguist v1.0.0", "Pulsar-V (RV32I CPU)", "Parley", "LaunchLedger"],
+    recentlyShipped: ["Pulsar-V CPU Lab", "Xenolinguist v1.0.0", "Parley", "LaunchLedger"],
     exploring:       ["Branch prediction & BTB design", "Formal verification", "On-device AI"],
     upNext:          ["Load-forward retiming & timer interrupts for Pulsar-V"],
     goal:            "Keep shipping & land a great 2027 co-op"
@@ -227,7 +234,7 @@ const parusan = {
 
 ## ⚡ Fun facts
 
-- 🧠 **Built a CPU from scratch** — Pulsar-V's pipelined core passes 43/43 formal checks and full RV32I compliance against the official SAIL golden model
+- 🧠 **Designed and verified two RISC-V cores** — the [Pulsar-V CPU Lab](https://parusann.github.io/pulsar-v/) exposes the five-stage pipeline, register writes, and memory accesses clock by clock
 - 🎬 **Anime-powered side projects** — Bingery recommends anime with a Claude agent, and 690+ automated tests say it actually works
 - 🧬 **Decoded alien languages (sort of)** — Xenolinguist runs its entire voice pipeline offline on your machine, inspired by *Project Hail Mary*
 - 🛰️ **Did due diligence on rocket launches** — LaunchLedger ranks launch-vehicle reliability with empirical-Bayes statistics on decades of launch data
